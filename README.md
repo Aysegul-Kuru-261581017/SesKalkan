@@ -105,10 +105,10 @@ Eğitim ayrıntıları (epoch, batch, süre, bellek): `cnn_egitim_notu.txt`, `wa
 
 - **ASVspoof 2019 LA** verisi bu depoda yoktur; yukarıdaki bağlantıdan, kendi lisans koşullarıyla
   indirilmelidir.
-- **Türkçe ses kayıtları** ekip üyelerinin gerçek sesleridir. Kayıtlar ve bunlardan üretilen sahte
-  sesler bu depoda yoktur ve hiçbir yerde paylaşılmaz. Her konuşmacı, kayıttan önce sesinin
-  kaydedilmesine, bu kayıttan sahte ses üretilmesine ve yalnızca bu deneyde kullanılmasına yazılı
-  onay vermiştir; onay her an geri alınabilir.
+- **Türkçe ses kayıtları** 3 gönüllünün gerçek sesleridir. Kayıtlar ve bunlardan üretilen sahte
+  sesler bu depoda yoktur ve hiçbir yerde paylaşılmaz. Gönüllüler sesinin kaydedilmesine, bu
+  kayıttan sahte ses üretilmesine ve yalnızca bu deneyde kullanılmasına onay verdi; onaylar yazılı
+  rıza formuyla belgelenir ve her an geri alınabilir.
 - Sahte sesler yalnızca tespit modelini test etmek için üretildi; kimseyi aramak ya da kandırmak
   için kullanılmaz.
 - **XTTS v2** modeli Coqui Public Model License (CPML) altındadır ve yalnızca ticari olmayan

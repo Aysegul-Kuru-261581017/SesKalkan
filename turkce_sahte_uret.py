@@ -13,7 +13,7 @@ Sahte sesler YALNIZCA o kişinin referans paragrafından üretilir; test edilen
 20 cümle referans olarak kullanılmaz. Dil: tr. Her cümle için ayrı seed
 (42'den türetilir), tekrar çalıştırınca aynı sesler çıkar.
 
-GİZLİLİK: kayitlar/ ve turkce_veri/ ekip üyelerinin gerçek sesleri ve
+GİZLİLİK: kayitlar/ ve turkce_veri/ gönüllülerin gerçek sesleri ve
 bunlardan üretilmiş sahteler içerir. GitHub'a, WhatsApp'a ya da ekip dışına
 gönderilmez (.gitignore bunları dışarıda tutar).
 
