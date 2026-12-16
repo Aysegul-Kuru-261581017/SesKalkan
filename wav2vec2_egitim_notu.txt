@@ -1,0 +1,7 @@
+Model: facebook/wav2vec2-xls-r-300m
+PyTorch 2.11.0+cu128
+Seed 42
+Karışık hassasiyet: bfloat16 autocast; feature encoder dondurulmuş; gradient checkpointing açık
+temiz eğitim: 10 epoch, batch 16 x birikim 2, lr 1e-05 (sınıflandırıcı 0.001), en iyi epoch 1 (doğrulama EER %0.75), süre 20.4 dk, en yüksek GPU belleği 6.1 GB
+telefon eğitim: 10 epoch, batch 16 x birikim 2, lr 1e-05 (sınıflandırıcı 0.001), en iyi epoch 6 (doğrulama EER %6.75), süre 24.5 dk, en yüksek GPU belleği 6.1 GB
+EER ve yakalama_FPR1 yüzde olarak.

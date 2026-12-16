@@ -1,0 +1,14 @@
+# SesKalkan ön deneyi - Python 3.11
+# İki MSI'da aynı ses dosyalarının çıkması için sürümleri değiştirmeyin.
+# Kurulum (RTX 5060 için CUDA 12.8):
+#   python -m pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu128
+# Norton vb. antivirüs SSL hatası verirse sona ekleyin: --use-feature=truststore
+numpy==2.4.6
+scipy==1.17.1
+soundfile==0.14.0
+scikit-learn==1.9.1
+torch==2.11.0+cu128
+torchaudio==2.11.0+cu128
+# wav2vec2 deneyi ve Türkçe test için
+transformers==5.27.1
+truststore==0.10.5

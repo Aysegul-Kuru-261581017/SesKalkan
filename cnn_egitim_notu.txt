@@ -1,0 +1,6 @@
+Cihaz: cuda
+PyTorch 2.11.0+cu128
+Seed 42
+temiz eğitim: 30 epoch, batch 64, lr 0.001, en iyi epoch 4 (doğrulama EER %0.00), süre 0.8 dk
+telefon eğitim: 30 epoch, batch 64, lr 0.001, en iyi epoch 27 (doğrulama EER %4.00), süre 0.8 dk
+EER ve yakalama_FPR1 yüzde olarak.

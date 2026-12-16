@@ -1,0 +1,34 @@
+# --- Veri: ASLA depoya girmez ---
+LA.zip
+asvspoof/
+hazir_veri/
+
+# --- Türkçe ses kayıtları ve üretilen sahte sesler (gizli, rızaya tabi) ---
+kayitlar/
+turkce_veri/
+*.wav
+*.flac
+*.m4a
+*.mp3
+*.aac
+*.ogg
+*.opus
+*.3gp
+*.amr
+
+# --- Model ağırlıkları (büyük) ---
+modeller/
+*.pt
+*.pth
+*.safetensors
+
+# --- Ortamlar ve önbellek ---
+.venv/
+.venv_xtts/
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+
+# --- Office geçici dosyaları ---
+~$*

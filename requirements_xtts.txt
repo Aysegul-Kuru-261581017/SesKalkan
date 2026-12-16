@@ -1,0 +1,15 @@
+# XTTS v2 ortamı (.venv_xtts) - Python 3.11. wav2vec2 ortamından ayrı tutulur.
+# Kurulum:
+#   python -m pip install -r requirements_xtts.txt --extra-index-url https://download.pytorch.org/whl/cu128
+# Notlar:
+# - transformers 5.x XTTS ile çalışmıyor; 4.57 sabit.
+# - torchcodec Windows'ta ffmpeg DLL'leri istiyor; turkce_sahte_uret.py ses okumayı
+#   soundfile'a yönlendiriyor, ffmpeg yalnızca komut satırı aracı olarak gerekli.
+# - XTTS v2 modeli Coqui Public Model License (CPML): yalnızca ticari olmayan kullanım.
+torch==2.11.0+cu128
+torchaudio==2.11.0+cu128
+coqui-tts[codec]==0.28.0
+transformers==4.57.6
+six
+soundfile
+truststore

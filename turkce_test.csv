@@ -1,0 +1,9 @@
+model,egitim,test,EER,yakalama_FPR1
+wav2vec2,temiz,temiz,14.17,48.33
+wav2vec2,temiz,telefon,34.17,21.67
+CNN,temiz,temiz,50.00,0.00
+CNN,temiz,telefon,60.83,0.00
+wav2vec2,telefon,temiz,33.33,28.33
+wav2vec2,telefon,telefon,31.67,20.00
+CNN,telefon,temiz,15.83,43.33
+CNN,telefon,telefon,53.33,0.00

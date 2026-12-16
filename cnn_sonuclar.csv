@@ -1,0 +1,5 @@
+model,egitim,test,EER,yakalama_FPR1
+CNN,temiz,temiz,9.25,79.25
+CNN,temiz,telefon,67.25,0.55
+CNN,telefon,temiz,22.25,35.05
+CNN,telefon,telefon,18.62,46.85
