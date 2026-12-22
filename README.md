@@ -19,8 +19,8 @@ eğitilince bu bozulma azalıyor mu?
 | ek | Telefon kalitesi | Temiz ses | Telefonla eğitilen model temiz seste ne yapıyor |
 
 - **Veri seti:** ASVspoof 2019 LA. Eğitim: `train` bölümünden 2000 gerçek + 2000 sahte (A01–A06).
-  Test: `eval` bölümünden 2000 gerçek + 2000 sahte; test sahteleri eğitimde hiç görülmemiş 13 klonlama
-  yönteminden (A07–A19). Bütün sesler 16 kHz, tek kanal, 4 saniye.
+  Test: `eval` bölümünden 2000 gerçek + 2000 sahte; test sahteleri 13 klonlama yönteminden (A07–A19);
+  bunların 11'i eğitimde hiç görülmemiş (A16 ve A19, eğitimdeki A04 ve A06 ile aynı yöntem). Bütün sesler 16 kHz, tek kanal, 4 saniye.
 - **Telefon simülasyonu** (`telefon_simulasyonu.py`): 8 kHz'e indirme, arka plan gürültüsü
   (SNR 15–30 dB), 300–3400 Hz telefon bandı, G.711 kodeği (μ-law / A-law), %1–5 paket kaybı
   (20 ms paketler), ardından 16 kHz'e geri çıkma.
